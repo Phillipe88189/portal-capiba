@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-30T13:51",
+  "atualizado_em": "2026-11-30T14:15",
   "comunicados": [
     {
       "numero": "2026-001",
@@ -376,6 +376,28 @@
         "Faz gosto brincar junto"
       ],
       "base": "Regimento Interno do Condomínio do Edifício Capiba (AGO de 24/02/2026): art. 15, caput e alínea d; art. 16, caput e alíneas b e f; art. 22, alíneas a, b e d"
+    },
+    {
+      "numero": "2026-020",
+      "publicado_em": "2026-11-30T14:15",
+      "tipo": "aviso",
+      "categoria": "Água e esgoto",
+      "fixado": false,
+      "titulo": "Água e esgoto: ajuste na faixa de 0 a 10 m³",
+      "resumo": "A tarifa individualizada de água e esgoto da faixa de 0 a 10 m³ passa de R$ 41,18 para R$ 82,36, para repassar a cobrança feita pela Compesa. O boleto de dezembro não muda; o ajuste aparece a partir do boleto de janeiro.",
+      "imagem": {
+        "src": "imagens/comunicados/2026-020-agua-esgoto.jpg",
+        "alt": "Quadro do ajuste da tarifa de água e esgoto: faixa de 0 a 10 m³ passa de R$ 41,18 para R$ 82,36; acima de 10 m³, R$ 14,18 por m³, sem alteração. Exemplos: 0 m³ e 9 m³ passam de R$ 41,18 para R$ 82,36; 15 m³ passa de R$ 112,08 para R$ 153,26. Boleto de dezembro igual ao atual; ajuste a partir do boleto de janeiro."
+      },
+      "texto": [
+        "Caros moradores, para atuar com transparência e responsabilidade, e seguindo o racional adotado quando começamos a cobrança individualizada de água e esgoto, a tarifa da faixa de 0 a 10 m³ terá um ajuste de R$ 41,18 a partir de dezembro: passa de R$ 41,18 para R$ 82,36.",
+        "O valor por m³ acima de 10 m³ continua o mesmo: R$ 14,18.",
+        "Exemplos. Consumo de 0 m³ ou de 9 m³: de R$ 41,18 para R$ 82,36. Consumo de 15 m³: de R$ 112,08 para R$ 153,26. Em todos os casos, a diferença é de R$ 41,18.",
+        "Quando aparece no boleto. No boleto de dezembro, a cobrança segue a mesma. O ajuste aparece a partir do boleto de janeiro.",
+        "Por que o ajuste. Ele é necessário para repassarmos a cobrança que vem sendo feita pela Compesa.",
+        "Qualquer dúvida, estamos à disposição."
+      ],
+      "assinatura": "Síndico e Subsíndico · Administração do Condomínio do Edifício Capiba"
     }
   ]
 }
