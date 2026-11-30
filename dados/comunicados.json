@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-27T14:15",
+  "atualizado_em": "2026-11-30T13:51",
   "comunicados": [
     {
       "numero": "2026-001",
@@ -355,6 +355,27 @@
         "Faz gosto conviver"
       ],
       "assinatura": "Administração do Condomínio do Edifício Capiba"
+    },
+    {
+      "numero": "2026-019",
+      "tipo": "educativo",
+      "serie": "Conhecendo o Regimento Interno",
+      "categoria": "Lazer",
+      "titulo": "Playground, quadra e Brinquedoteca",
+      "publicado_em": "2026-11-30T13:51",
+      "assinatura": "Administração do Condomínio do Edifício Capiba",
+      "fixado": false,
+      "resumo": "Veja os horários e os principais cuidados para usar o playground, a quadra esportiva e a Brinquedoteca do nosso prédio.",
+      "texto": [
+        "Os comunicados educativos explicam, um tema por vez, as regras do nosso Regimento Interno. Hoje o assunto são o playground, a quadra esportiva e a Brinquedoteca (arts. 15, 16 e 22).",
+        "O playground funciona das 6h às 22h e é destinado às crianças moradoras e visitantes, sempre com a supervisão dos responsáveis (art. 15, caput e d).",
+        "A quadra esportiva funciona das 6h às 22h, todos os dias. Quando houver fila de espera, cada partida de futebol dura no máximo 30 minutos (art. 16, caput e b).",
+        "Na quadra, não é permitido levar garrafas, copos ou outros utensílios de vidro (art. 16, f).",
+        "A Brinquedoteca funciona das 7h às 22h. Não entre com comida ou bebida e, ao sair, deixe o espaço limpo e organizado para quem vier depois (art. 22, a, b e d).",
+        "Com esses cuidados, as áreas das crianças e do esporte ficam seguras e agradáveis para todos no nosso prédio.",
+        "Faz gosto brincar junto"
+      ],
+      "base": "Regimento Interno do Condomínio do Edifício Capiba (AGO de 24/02/2026): art. 15, caput e alínea d; art. 16, caput e alíneas b e f; art. 22, alíneas a, b e d"
     }
   ]
 }
