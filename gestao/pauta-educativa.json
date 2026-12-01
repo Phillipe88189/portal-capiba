@@ -194,10 +194,12 @@
       "artigos": [
         "28"
       ],
-      "status": "pendente",
+      "status": "publicado",
       "trechos": {
         "art. 28": "Art. 28. É de responsabilidade de cada morador retirar o mais breve possível as correnspondências que chegarem a portaria. Qualquer problema em decorrencia da não retirada imediata dos volumes é de inteira responsabilidade do morador, sendo os funcionários/gestão isentos de responsabilidade."
-      }
+      },
+      "comunicado": "2026-021",
+      "publicado_em": "2026-12-01"
     },
     {
       "ordem": 15,
