@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-01T13:51",
+  "atualizado_em": "2026-12-02T13:51",
   "comunicados": [
     {
       "numero": "2026-001",
@@ -418,6 +418,27 @@
         "Faz gosto conviver"
       ],
       "base": "Regimento Interno do Condomínio do Edifício Capiba (AGO de 24/02/2026): art. 28"
+    },
+    {
+      "numero": "2026-022",
+      "tipo": "educativo",
+      "serie": "Conhecendo o Regimento Interno",
+      "categoria": "Instalações e fachada",
+      "titulo": "Instalações nas unidades e fachada",
+      "publicado_em": "2026-12-02T13:51",
+      "assinatura": "Administração do Condomínio do Edifício Capiba",
+      "fixado": false,
+      "resumo": "Veja o que o nosso Regimento Interno diz sobre a fachada, as antenas, os halls dos andares, as viagens longas e o uso da energia comum.",
+      "texto": [
+        "Os comunicados educativos explicam, um tema por vez, as regras do nosso Regimento Interno. Hoje o assunto são as instalações nas unidades e a fachada do prédio (art. 31).",
+        "Alterações na fachada, como novos elementos ou intervenções que comprometam a estética, precisam de autorização da administração e da Assembleia Geral. Sem ela, a alteração pode ter de ser desfeita, conforme determinação da administração (art. 31, c).",
+        "Antenas não podem ser instaladas nas janelas e sacadas. Elas só podem ficar nos locais apropriados, autorizados previamente pela administração (art. 31, b).",
+        "Nos halls dos andares, evite instalações que deixem fiação exposta ou tubulação aparente. Também não é permitido instalar câmeras de segurança de uso privado nesses halls (art. 31, j e o).",
+        "Se você for ficar fora por mais de 96 horas, feche a água e o gás da sua unidade e informe à administração um telefone de contato e quem responde pela unidade nesse período. Assim, conseguimos agir rápido em caso de emergência (art. 31, g).",
+        "Não use a energia elétrica comum do condomínio para instalações que atendam só à sua unidade (art. 31, k).",
+        "Faz gosto cuidar do nosso prédio"
+      ],
+      "base": "Regimento Interno do Condomínio do Edifício Capiba (AGO de 24/02/2026): art. 31, alíneas b, c, g, j, k e o"
     }
   ]
 }
