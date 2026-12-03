@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T13:51",
+  "atualizado_em": "2026-12-03T13:51",
   "comunicados": [
     {
       "numero": "2026-001",
@@ -439,6 +439,27 @@
         "Faz gosto cuidar do nosso prédio"
       ],
       "base": "Regimento Interno do Condomínio do Edifício Capiba (AGO de 24/02/2026): art. 31, alíneas b, c, g, j, k e o"
+    },
+    {
+      "numero": "2026-023",
+      "tipo": "educativo",
+      "serie": "Conhecendo o Regimento Interno",
+      "categoria": "Funcionários",
+      "titulo": "Funcionários do condomínio: o que fazem",
+      "publicado_em": "2026-12-03T13:51",
+      "assinatura": "Administração do Condomínio do Edifício Capiba",
+      "fixado": false,
+      "resumo": "Conheça as funções da equipe do nosso prédio e veja como você pode colaborar com o trabalho da portaria e dos demais funcionários.",
+      "texto": [
+        "Os comunicados educativos explicam, um tema por vez, as regras do nosso Regimento Interno. Hoje o assunto são os funcionários do condomínio e o que cada um faz (arts. 23 a 27).",
+        "O porteiro identifica todos os visitantes, mesmo os que vêm com frequência. A entrada de visitantes e de prestadores de serviço só é liberada com a sua autorização prévia (art. 24, a, b e e).",
+        "Por segurança, o porteiro não vai até o passa volumes e não deixa entregadores passarem da eclusa. Toda a conversa com entregadores é feita pelo interfone do passa volumes (art. 24, c e d).",
+        "A portaria não guarda dinheiro nem volumes de grande porte, mesmo com autorização do morador (art. 24, k).",
+        "Os funcionários não podem receber chaves nem dirigir os veículos dos moradores. Se isso acontecer, o condomínio não responde por furtos ou danos nesses veículos (art. 23, h).",
+        "Além da portaria, o encarregado vistoria todos os dias as áreas comuns e acompanha os serviços, a zeladoria cuida da limpeza e do lixo das áreas comuns, e o rondante faz a ronda noturna (art. 25, f e g; art. 26, a e b; art. 27, c).",
+        "Faz gosto conviver"
+      ],
+      "base": "Regimento Interno do Condomínio do Edifício Capiba (AGO de 24/02/2026): art. 23, alínea h; art. 24, alíneas a, b, c, d, e e k; art. 25, alíneas f e g; art. 26, alíneas a e b; art. 27, alínea c"
     }
   ]
 }
