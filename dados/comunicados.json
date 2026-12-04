@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T13:51",
+  "atualizado_em": "2026-12-04T13:51",
   "comunicados": [
     {
       "numero": "2026-001",
@@ -460,6 +460,26 @@
         "Faz gosto conviver"
       ],
       "base": "Regimento Interno do Condomínio do Edifício Capiba (AGO de 24/02/2026): art. 23, alínea h; art. 24, alíneas a, b, c, d, e e k; art. 25, alíneas f e g; art. 26, alíneas a e b; art. 27, alínea c"
+    },
+    {
+      "numero": "2026-024",
+      "tipo": "educativo",
+      "serie": "Conhecendo o Regimento Interno",
+      "categoria": "Penalidades",
+      "titulo": "Penalidades e direito de defesa",
+      "publicado_em": "2026-12-04T13:51",
+      "assinatura": "Administração do Condomínio do Edifício Capiba",
+      "fixado": false,
+      "resumo": "Entenda como funcionam a advertência e a multa no nosso prédio e como você pode apresentar defesa.",
+      "texto": [
+        "Os comunicados educativos explicam, um tema por vez, as regras do nosso Regimento Interno. Hoje o assunto são as penalidades e o seu direito de defesa (art. 39).",
+        "Quem descumpre a lei, a Convenção ou o Regimento Interno está sujeito a advertência ou multa, que podem ser aplicadas sem uma ordem obrigatória (art. 39, caput). A reincidência vale para qualquer infração ao Regimento, e não só para a repetição da mesma infração (art. 39, I, a).",
+        "Conforme a gravidade, o síndico pode notificar a multa direto, sem advertência antes. Nesse caso, a multa precisa de autorização prévia do Conselho Fiscal (art. 39, II, a e b).",
+        "A primeira multa pode variar de 50% a 100% da taxa condominial do mês da infração, de acordo com a gravidade. Na reincidência, a multa é duplicada (art. 39, III, b). A reincidência é contada por 2 anos a partir da última infração; se houver nova infração nesse período, a contagem recomeça (art. 39, V, d).",
+        "Depois de receber a multa, você tem 10 dias corridos para apresentar defesa à Administração, que a encaminha ao Conselho Fiscal para decisão. Se a defesa for negada, você pode levá-la à Assembleia Geral, em última instância, mas a multa continua devendo ser paga (art. 39, IV, a e b). Quem não apresenta defesa nesse prazo perde o direito de recorrer à Assembleia (art. 39, V, c).",
+        "Você responde pela conduta dos seus filhos e empregados nas áreas do condomínio. E o proprietário que, depois de notificado, não toma providências sobre infrações do inquilino responde junto com ele pelas penalidades (art. 39, V, e e f)."
+      ],
+      "base": "Regimento Interno do Condomínio do Edifício Capiba (AGO de 24/02/2026): art. 39, caput; inciso I, alínea a; inciso II, alíneas a e b; inciso III, alínea b; inciso IV, alíneas a e b; inciso V, alíneas c, d, e e f"
     }
   ]
 }
