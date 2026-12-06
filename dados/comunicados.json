@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T13:51",
+  "atualizado_em": "2026-12-06T15:15",
   "comunicados": [
     {
       "numero": "2026-001",
@@ -480,6 +480,29 @@
         "Você responde pela conduta dos seus filhos e empregados nas áreas do condomínio. E o proprietário que, depois de notificado, não toma providências sobre infrações do inquilino responde junto com ele pelas penalidades (art. 39, V, e e f)."
       ],
       "base": "Regimento Interno do Condomínio do Edifício Capiba (AGO de 24/02/2026): art. 39, caput; inciso I, alínea a; inciso II, alíneas a e b; inciso III, alínea b; inciso IV, alíneas a e b; inciso V, alíneas c, d, e e f"
+    },
+    {
+      "numero": "2026-025",
+      "tipo": "aviso",
+      "categoria": "Avisos gerais",
+      "titulo": "Recados importantes da semana",
+      "publicado_em": "2026-12-06T15:15",
+      "assinatura": "Administração do Condomínio do Edifício Capiba",
+      "fixado": false,
+      "resumo": "Cinco recados: alerta de possível vazamento em algumas unidades (visita gratuita da Standard), chamados da tomada de emergência até terça, 08/12, ar-condicionado das áreas comuns, Brinquedoteca e Coworking.",
+      "imagem": {
+        "src": "imagens/comunicados/2026-025-recados.jpg",
+        "alt": "Comunicado Recados importantes, de 06/12/2026, com os cinco recados: possível vazamento, tomada de emergência, ar-condicionado nas áreas comuns, Brinquedoteca e Coworking."
+      },
+      "texto": [
+        "Boa tarde, moradores. Seguem cinco pontos importantes para o nosso dia a dia no Capiba.",
+        "1. Possível vazamento. A Standard identificou sinal de possível vazamento nas unidades 103, 202, 303, 501, 503, 803, 1103, 1603, 1902, 2203, 2302 e 3102. Como boa parte delas é de ocupação recente, o alerta pode ser apenas reflexo do início de uso. Ainda assim, vale conferir: a visita da Standard não tem custo. Agende pelo (81) 98584-7166.",
+        "2. Tomada de emergência. Se a tomada de emergência da sua unidade ainda apresenta problema, abra um chamado no Facilitat e envie o número do chamado ao Subsíndico até terça-feira, 08/12. Na quarta-feira, 09/12, o tema será levado à reunião com a Vale do Ave. Quanto mais chamados, mais claro fica que o problema é geral, e não pontual.",
+        "3. Ar-condicionado nas áreas comuns. Ao sair de qualquer área comum, confira se o ar-condicionado ficou desligado. É um gesto simples que reduz o consumo de energia e ajuda a evitar aumento da taxa condominial.",
+        "4. Brinquedoteca. Ao sair, deixe os brinquedos organizados. Os sapatos ficam do lado de fora, na sapateira reservada para isso.",
+        "5. Coworking. As baias são estações de trabalho e estudo, e o silêncio é a regra. Em chamadas pontuais, o uso de fone de ouvido é obrigatório e a conversa deve ser em tom baixo. Para reuniões, reserve a sala de reunião.",
+        "Faz gosto conviver"
+      ]
     }
   ]
 }
