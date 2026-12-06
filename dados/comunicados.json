@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-06T15:15",
+  "atualizado_em": "2026-12-06T19:55",
   "comunicados": [
     {
       "numero": "2026-001",
@@ -501,6 +501,30 @@
         "3. Ar-condicionado nas áreas comuns. Ao sair de qualquer área comum, confira se o ar-condicionado ficou desligado. É um gesto simples que reduz o consumo de energia e ajuda a evitar aumento da taxa condominial.",
         "4. Brinquedoteca. Ao sair, deixe os brinquedos organizados. Os sapatos ficam do lado de fora, na sapateira reservada para isso.",
         "5. Coworking. As baias são estações de trabalho e estudo, e o silêncio é a regra. Em chamadas pontuais, o uso de fone de ouvido é obrigatório e a conversa deve ser em tom baixo. Para reuniões, reserve a sala de reunião.",
+        "Faz gosto conviver"
+      ]
+    },
+    {
+      "numero": "2026-026",
+      "tipo": "aviso",
+      "categoria": "Natal",
+      "titulo": "Confraternização de Natal do Capiba",
+      "publicado_em": "2026-12-06T19:55",
+      "assinatura": "Administração do Condomínio do Edifício Capiba",
+      "fixado": true,
+      "valido_ate": "2026-12-14",
+      "resumo": "Segunda, 14/12, das 17h às 22h, no Salão de festas e Gazebo grill. R$ 49,00 por pessoa; crianças até 6 anos não pagam. Confirme até 09/12.",
+      "imagem": {
+        "src": "imagens/comunicados/2026-026-natal.jpg",
+        "alt": "Convite da Confraternização de Natal do Capiba: segunda-feira, 14/12, das 17h às 22h, no Salão de festas e Gazebo grill; crepes salgados e doces, refrigerante e suco; R$ 49,00 por pessoa, crianças até 6 anos não pagam; confirmação até 09/12."
+      },
+      "texto": [
+        "Caros moradores, nosso prédio ganhou muitos vizinhos novos este ano, e o Natal é o melhor motivo para nos conhecermos. Venha celebrar com a gente!",
+        "Quando: segunda-feira, 14/12, das 17h às 22h.",
+        "Onde: Salão de festas e Gazebo grill.",
+        "Comes: crepes salgados acompanhados de salada e crepes doces acompanhados de sorvete. Bebes: refrigerante e suco.",
+        "Valor: R$ 49,00 por pessoa. Crianças até 6 anos não pagam; a partir de 7 anos, valor integral.",
+        "Confirme sua presença até quarta-feira, 09/12.",
         "Faz gosto conviver"
       ]
     }
